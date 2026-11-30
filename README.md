@@ -275,7 +275,7 @@ AI Engineer | AI Full Stack Engineer
 
 
 ---
-**Last updated:** 2026-11-16
+**Last updated:** 2026-11-30
 
 
 ## Requirements
