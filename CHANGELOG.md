@@ -37,3 +37,6 @@ All notable changes to this project are documented here.
 
 ### 2026-12-01
 - Routine maintenance checkpoint.
+
+### 2026-12-02
+- Verified build/tooling configuration is current.
